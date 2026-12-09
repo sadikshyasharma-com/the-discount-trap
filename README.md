@@ -60,6 +60,16 @@ Built through AI-assisted development.
 - BOGO assumes unchanged shipping costs.
 - Recommendations are rule-based, not AI predictions.
 
+## Case Study
+
+Can a campaign increase revenue while reducing profit?
+
+Explore how a fictional D2C beauty brand's proposed
+30% discount impacts its contribution margins,
+and how alternative promotional strategies compare.
+
+[Read the full case study](./CASE-STUDY.md)
+
 ## Roadmap
 
 - [x] Interactive promotion simulator
